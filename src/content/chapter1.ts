@@ -8,7 +8,7 @@ import type { Fact, Partner } from "./types";
  *  - "reported"   → reported after the event (e.g. the post-event recap)
  *  - "advertised" → promoted before the event; not a verified outcome
  *
- * Source: the official Chapter 1 website (innovahack.eliteforums.in) and the
+ * Source: the official Chapter 1 website (innovahack.eliteforums.co.in) and the
  * organizer's post-event recap, as supplied in the Chapter 2 brief.
  */
 

@@ -543,11 +543,11 @@ insert into public.site_content (key, value) values ('event', $seed${
   "partners": [],
   "contact": {
     "general": {
-      "value": "innovahack@eliteforums.in",
+      "value": "innovahack@eliteforums.co.in",
       "status": "confirmed"
     },
     "partnerships": {
-      "value": "innovahack@eliteforums.in",
+      "value": "innovahack@eliteforums.co.in",
       "status": "confirmed"
     }
   },

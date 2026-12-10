@@ -183,11 +183,11 @@ export const event = {
 
   contact: {
     general: {
-      value: "innovahack@eliteforums.in",
+      value: "innovahack@eliteforums.co.in",
       status: "confirmed",
     } as Fact<string>,
     partnerships: {
-      value: "innovahack@eliteforums.in",
+      value: "innovahack@eliteforums.co.in",
       status: "confirmed",
     } as Fact<string>,
   },
@@ -295,7 +295,7 @@ export const siteUrl = (
     ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
     : process.env.VERCEL_ENV !== "preview" && process.env.VERCEL_URL
       ? `https://${process.env.VERCEL_URL}`
-      : "https://innovahack.eliteforums.in")
+      : "https://innovahack.eliteforums.co.in")
 ).replace(/\/+$/, "");
 
-export const chapter1Website = "https://innovahack.eliteforums.in/";
+export const chapter1Website = "https://innovahack.eliteforums.co.in/";
